@@ -1,0 +1,4 @@
+# folder output default
+downloads/
+# biner hasil go build
+*.exe
