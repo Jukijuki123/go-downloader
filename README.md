@@ -204,6 +204,17 @@ WSL/Linux), lalu `CGO_ENABLED=1 go test -race ./...`.
       `golang.org/x/sync/errgroup` + `SetLimit`, lalu bandingkan mana yang lebih
       gampang dibaca dan apa yang hilang/bertambah.
 
+## Materi belajar terstruktur (dari nol sampai paham proyek ini)
+
+Proyek ini Level 3 — cocok sebagai proyek capstone, bukan materi pertama. Materi
+belajar bertahap yang memakai proyek ini sebagai contoh (Modul 0–9 + lampiran, plus
+contoh yang bisa dijalankan di `belajar/contoh/`) ada di:
+
+**[belajar/README.md](belajar/README.md)** — peta jalan, jadwal 6 minggu, cara pakai.
+
+Ringkas: Modul 0 alat → 1 fondasi → 2 slice/map/string → 3 struct/method/pointer →
+4 error → 5 interface/io → 6 concurrency → 7 context → 8 testing → 9 bedah proyek ini.
+
 ## Lanjut setelah ini
 
 Masih Level 3: **Simple Web Scraper** — pola worker pool yang sama, tinggal ganti
